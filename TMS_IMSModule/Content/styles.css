@@ -1,0 +1,162 @@
+﻿/* General Styling */
+@import url('styles.css');
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Fixed Header Styling */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: radial-gradient(circle, #62C837, #4FA52B);
+    z-index: 1000;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+    padding: 10px 0;
+}
+
+/* Navbar General Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    margin: 0;
+    padding: 0 10px;
+}
+
+/* Left Section: Logo and Company Name */
+.logo-container {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.company-logo {
+    height: 60px;
+    width: auto;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+
+    .company-logo:hover {
+        transform: scale(1.1);
+    }
+
+.company-name {
+    font-size: 30px;
+    font-weight: bold;
+    color: #62C837;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Center Section: IMS Module Title */
+.navbar-center {
+    text-align: center;
+    flex: 1;
+}
+
+.ims-title {
+    font-size: 50px;
+    color: #FFFFFF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 3px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Right Section: User Info and Logout Button */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 20px;
+}
+
+.username {
+    font-size: 18px;
+    color: #FFFFFF;
+    margin-right: 10px;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.logout-btn {
+    background: linear-gradient(90deg, #ffb400, #f0a500);
+    border: none;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    padding: 8px 20px;
+    border-radius: 30px;
+    box-shadow: 0px 4px 10px rgba(255, 180, 0, 0.4);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .logout-btn i {
+        margin-right: 8px;
+        font-size: 18px;
+    }
+
+    .logout-btn:hover {
+        background: linear-gradient(90deg, #f0a500, #ffb400);
+        transform: translateY(-2px);
+        box-shadow: 0px 6px 12px rgba(255, 180, 0, 0.6);
+    }
+
+    .logout-btn:active {
+        transform: translateY(0);
+        box-shadow: 0px 4px 8px rgba(255, 180, 0, 0.4);
+        background: linear-gradient(90deg, #e09500, #d48400);
+    }
+
+/* Shift Date Input Styling */
+.datepicker {
+    padding: 12px 15px;
+    font-size: 16px;
+    font-weight: bolder;
+ /*   border-radius: 8px;*/
+    /*border: 2px solid #ddd;*/
+ /*   width: 10%;*/
+    background-color: #f7f7f7;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+    color:darkslategrey;
+}
+
+    .datepicker:focus {
+        border-color: #007bff;
+        background-color: #e6f0ff;
+        outline: none;
+        background-color: #cce5ff; /* Add this to change the background on focus */
+    }
+
+    /* Highlight selected date */
+    .datepicker.selected {
+        background-color: forestgreen; /* Highlight color for selected date */
+        color: white; /* Text color for contrast */
+    }
+
+    /* Hover Effects */
+    .datepicker:hover {
+        border-color: #007bff;
+        cursor: pointer;
+        box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+    }
+
+/* Column Styling */
+.col-sm-5, .col-sm-7 {
+    display: flex;
+    align-items: center;
+}
+
+
+
